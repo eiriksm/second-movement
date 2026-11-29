@@ -90,12 +90,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/eiriksm/fesk-demo-face.git",
-                "reference": "ff4faa1954e1344453fbe76bf31224d62aaa2c4d"
+                "reference": "f818a2012730d92637c894344ee71f8a6478e888"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/eiriksm/fesk-demo-face/zipball/ff4faa1954e1344453fbe76bf31224d62aaa2c4d",
-                "reference": "ff4faa1954e1344453fbe76bf31224d62aaa2c4d",
+                "url": "https://api.github.com/repos/eiriksm/fesk-demo-face/zipball/f818a2012730d92637c894344ee71f8a6478e888",
+                "reference": "f818a2012730d92637c894344ee71f8a6478e888",
                 "shasum": ""
             },
             "default-branch": true,
@@ -108,7 +108,7 @@
                 "source": "https://github.com/eiriksm/fesk-demo-face/tree/main",
                 "issues": "https://github.com/eiriksm/fesk-demo-face/issues"
             },
-            "time": "2026-10-10T17:55:15+00:00"
+            "time": "2026-11-29T11:38:52+00:00"
         },
         {
             "name": "eiriksm/lux-demo-face",
